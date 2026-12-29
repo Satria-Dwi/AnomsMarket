@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "1.7.6",
-  "url": "https://github.com/Satria-Dwi/AnomsMarket/releases/download/v1.7.6/Anoms-Market-1.7.6.apk",
-  "sha256": "97a7fa3d25f56ce735556b3316d94312d7ec7f22c09d342a6b00d67977d8e8e7",
-  "ukuran": 14538646,
-  "catatan": "Pengaturan Toko: jatuh tempo kredit default (hari) bisa diatur, mis. 7 hari."
+  "versionCode": 27,
+  "versionName": "1.7.7",
+  "url": "https://github.com/Satria-Dwi/AnomsMarket/releases/download/v1.7.7/Anoms-Market-1.7.7.apk",
+  "sha256": "a61ec3ddb52e7564427b67d1676abc79b838e54460fae65ab26ef615faf62d17",
+  "ukuran": 14555030,
+  "catatan": "Kasir: pilihan cepat jatuh tempo kredit - Hari ini (dibayar sore), 7 hari, 1 bulan."
 }
