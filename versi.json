@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "1.7.4",
-  "url": "https://github.com/Satria-Dwi/AnomsMarket/releases/download/v1.7.4/Anoms-Market-1.7.4.apk",
-  "sha256": "c5aabbf659237c6188172c1b40365f8ddf88f8be7111befd63f28046390da6a1",
+  "versionCode": 25,
+  "versionName": "1.7.5",
+  "url": "https://github.com/Satria-Dwi/AnomsMarket/releases/download/v1.7.5/Anoms-Market-1.7.5.apk",
+  "sha256": "701152b79153475509455cc9f610fe762e7e1c9881303b5b9a1ecdea2b8ce7f2",
   "ukuran": 14538646,
-  "catatan": "Perbaikan stok: pengiriman stok ke server tidak lagi terhitung dua kali saat internet putus. Edit produk tidak mengubah stok. Kartu Stok memberi peringatan bila ada sisa minus."
+  "catatan": "Piutang: nota yang jatuh tempo hari ini masuk filter Jatuh tempo (ditandai 'hari ini')."
 }
