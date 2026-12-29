@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.7.3",
-  "url": "https://github.com/Satria-Dwi/AnomsMarket/releases/download/v1.7.3/Anoms-Market-1.7.3.apk",
-  "sha256": "83c7a2f4acdfc121815c9662fbbcb86ee6b536941f9e41c4ae451724b7c5d320",
+  "versionCode": 24,
+  "versionName": "1.7.4",
+  "url": "https://github.com/Satria-Dwi/AnomsMarket/releases/download/v1.7.4/Anoms-Market-1.7.4.apk",
+  "sha256": "c5aabbf659237c6188172c1b40365f8ddf88f8be7111befd63f28046390da6a1",
   "ukuran": 14538646,
-  "catatan": "Pembaruan langsung dari aplikasi (Menu → Pembaruan Aplikasi). Sinkron lebih hemat, pemulihan backup lebih aman."
+  "catatan": "Perbaikan stok: pengiriman stok ke server tidak lagi terhitung dua kali saat internet putus. Edit produk tidak mengubah stok. Kartu Stok memberi peringatan bila ada sisa minus."
 }
