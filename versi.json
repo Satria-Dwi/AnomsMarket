@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "1.7.7",
-  "url": "https://github.com/Satria-Dwi/AnomsMarket/releases/download/v1.7.7/Anoms-Market-1.7.7.apk",
-  "sha256": "a61ec3ddb52e7564427b67d1676abc79b838e54460fae65ab26ef615faf62d17",
+  "versionCode": 28,
+  "versionName": "1.7.8",
+  "url": "https://github.com/Satria-Dwi/AnomsMarket/releases/download/v1.7.8/Anoms-Market-1.7.8.apk",
+  "sha256": "bc9f564072d3609e7767f8acee52ee4d6f91e89bcec2b7a4b15135412597d51e",
   "ukuran": 14555030,
-  "catatan": "Kasir: pilihan cepat jatuh tempo kredit - Hari ini (dibayar sore), 7 hari, 1 bulan."
+  "catatan": "Sinkron otomatis & hemat: transaksi langsung dikirim tanpa membaca server; data diambil saat aplikasi dibuka, tiap 15 menit, dan saat internet kembali; real-time hanya untuk transaksi sales; berhenti sementara saat jatah server habis. Login ulang tidak membaca ulang semua data. Stok tertunda tidak hilang saat akun berganti. Kartu Stok & Beranda menandai stok yang berubah mengikuti server."
 }
